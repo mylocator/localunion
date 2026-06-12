@@ -1,0 +1,6 @@
+{
+  "name": "MyLocator.com",
+  "description": "MyLocator.com: The everything app. Privacy-first, AI-powered system for hands-free contextual life, time, health, sleep, consumer and business optimization.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
